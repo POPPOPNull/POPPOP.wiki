@@ -1,5 +1,3 @@
-### POPPOP WIKI
-
 ### user계층 기능
 
 |로그인|
